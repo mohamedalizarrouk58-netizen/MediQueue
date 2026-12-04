@@ -1,0 +1,7 @@
+module Lab {
+    interface LabService {
+        string submit(in wstring testName);
+        // Chaîne vide tant que l'analyse est en cours.
+        wstring getResult(in string requestId);
+    };
+};
